@@ -1,4 +1,4 @@
-Welcome to the Battleships wiki!
+![](file:///C:/Users/Anuar/Documents/dsadsadsadsa.jpg)Welcome to the Battleships wiki!
 
 Game title: Battleship.
 
