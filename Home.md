@@ -10,5 +10,4 @@ Battleship (also Battleships or Sea Battle[1]) is a guessing game for two player
 
 Game flow
 
-![](file:///C:/Users/Anuar/Desktop/WhatsApp%20Image%202017-09-13%20at%2009.20.17.jpeg)
 
