@@ -50,3 +50,20 @@ If "by", the move goes to the opponent, and if he got into the multi-decked ship
 The game ends when one of its members loses all the ships.
 
 ![](wiki/image/img5.png)
+
+**Assets**
+***
+
+Images:
+1. Images of different ship'e pieces
+2. Map
+3. Background Image
+4. Button Icon
+5. Graphical Content for Main Menu
+
+Audio:
+1. Background Music
+2. Start& Finish& Win& Lose game sfx
+3. Hit sfx & Miss sfx
+4. Explosion's sfx
+5. Button pressed sfx
