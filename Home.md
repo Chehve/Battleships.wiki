@@ -15,5 +15,5 @@ User Interface ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images
 
 1.The main menu of the game
 
-
+![](wiki/image/image.jpg)
 
