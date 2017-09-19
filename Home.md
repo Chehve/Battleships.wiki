@@ -17,9 +17,13 @@ User Interface ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images
 
 ![](wiki/image/img1.jpg)
 
+2.In this section, you need to choose game mode
+
+![](wiki/image/img2.jpg)
+
 ![](wiki/image/image.jpg)
 fdfd
-![](wiki/image/img2.jpg)
+
 ds
 fdsfds
 
