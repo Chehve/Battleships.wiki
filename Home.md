@@ -21,13 +21,11 @@ User Interface ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images
 
 ![](wiki/image/img2.jpg)
 
+3.After arranging all your ships you can start the game
 ![](wiki/image/image.jpg)
-fdfd
 
-ds
-fdsfds
 
-jhg
+
 
 
 ![](wiki/image/img5.png)
