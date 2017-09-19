@@ -12,5 +12,6 @@ Game flow
 ![](wiki/image/image1.jpeg)
 
 User Interface 
+
 1.The main menu of the game.
 
