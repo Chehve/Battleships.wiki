@@ -4,9 +4,13 @@
 
 Team members: Anuar Kopzhassarov (4325389), Temirlan Khaiyrmullin (100061382), Koo Han Ruey (100075121)
 
+***
+
 **Overview**
 
 Battleship (also Battleships or Sea Battle[1]) is a guessing game for two players. The object is to sink the opponent's entire fleet without him sinking the player's fleet first. In this updated version, both the player and the computer get extra firepower from military aircraft and support weapons. There are even scenarios that start a player off in a pre-played game that he must resume (and overcome a bleak scenario). 
+
+***
 
 **Game flow**
 ![](wiki/image/image1.jpeg)
@@ -24,6 +28,7 @@ User Interface ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images
 3.After arranging all your ships you can start the game
 ![](wiki/image/image.jpg)
 
+***
 
 **Gameplay**
 
@@ -51,8 +56,9 @@ The game ends when one of its members loses all the ships.
 
 ![](wiki/image/img5.png)
 
-**Assets**
 ***
+
+**Assets**
 
 Images:
 1. Images of different ship'e pieces
