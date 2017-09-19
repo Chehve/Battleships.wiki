@@ -1,14 +1,14 @@
-Welcome to the Battleships wiki!
+**Welcome to the Battleships wiki!**
 
-Game title: Battleship.
+**Game title: Battleship.**
 
 Team members: Anuar Kopzhassarov (4325389), Temirlan Khaiyrmullin (100061382), Koo Han Ruey (100075121)
 
-Overview
+**Overview**
 
 Battleship (also Battleships or Sea Battle[1]) is a guessing game for two players. The object is to sink the opponent's entire fleet without him sinking the player's fleet first. In this updated version, both the player and the computer get extra firepower from military aircraft and support weapons. There are even scenarios that start a player off in a pre-played game that he must resume (and overcome a bleak scenario). 
 
-Game flow
+**Game flow**
 ![](wiki/image/image1.jpeg)
 
 User Interface ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwi9g7rzhrHWAhVMNo8KHcq0DUwQjRwIBw&url=%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26cad%3Drja%26uact%3D8%26ved%3D0ahUKEwi9g7rzhrHWAhVMNo8KHcq0DUwQjRwIBw%26url%3Dhttp%253A%252F%252Fblog.ubi.com%252Fbattleship-updates-classic-naval-combat-game-modern-consoles%252F%26psig%3DAFQjCNEJD8jiuXfEpaRDB64GSR3jWYRV-Q%26ust%3D1505903559346199&psig=AFQjCNEJD8jiuXfEpaRDB64GSR3jWYRV-Q&ust=1505903559346199)
@@ -25,7 +25,28 @@ User Interface ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images
 ![](wiki/image/image.jpg)
 
 
+**Gameplay**
 
+The left squares draw ships. This is the player's fleet. The total number of ships is 10 pieces.
+ 
+1 deck (1 cell size) - 4 pieces.
+2-deck (2 cells in size) - 3 pieces.
+3-deck (3 cells in size) - 2 pieces.
+4-deck (4 cells in size) - 1 piece.
 
+The rules for the location of ships are simple - it is impossible that the ships touch neither sides nor even corners. At least one cell between them must be required. To the edges of the field ships can be pressed. Yes, the ship is cells running in a row. There should be no bends.
+ 
+The goal of this game is to destroy all enemy ships. The winner is the one who will make it first.
+
+When all preparations are finished and the ships are set to start the battle.
+Course of the game
+The right of the first move is drawn by lot.
+The first player makes a "shot" - he calls the coordinate of any cell, for example, D2 and puts in this cell on the opponent's field (in his leaf) a point.
+The second player looks, whether there is in this cage its boat.
+If there is no ship, he says "Missed" or "Past" and the right turn passes to him.
+If in this cage there is a single-deck ship (from one cage), the player says "Kill" and marks a "padded ship" with a cross. The first player draws in the cage D2 enemy ship. (By the way, around it, you can immediately put dots, because next to the cells without ships and shoot them is not necessary).
+And makes another "shot."
+If "by", the move goes to the opponent, and if he got into the multi-decked ship, the opponent says "Wounded." Here, the first player needs to guess in which direction the cells of the ship are located and make the correct "shot." I did not guess - I lost my move. Guessed, you can shoot until the whole ship is "killed". Each player marks both his shots and the shots of the opponent.
+The game ends when one of its members loses all the ships.
 
 ![](wiki/image/img5.png)
