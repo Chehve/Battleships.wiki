@@ -99,3 +99,7 @@ Audio:
 19. ResultOfAttack： The result of an attack.
 20. SeaGrid ：The SeaGrid is the grid upon which the ships are deployed.
 21. SeaGridAdapter : allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+22. Ship: all the details about itself.example ,the ship name,size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
+23. ShipName :The names of all of the ships in the gam
+24. Tile ： knows its location on the grid, if it is a ship and if it has been shot before
+25. TileView： The values that are visable for a given tile.
