@@ -96,3 +96,6 @@ Audio:
 16. Direction : the ship can be oriented.
 17. ISeaGrid : defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.
 18. player : has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attach.
+19.ResultOfAttack： The result of an attack.
+20.SeaGrid ：The SeaGrid is the grid upon which the ships are deployed.
+21.SeaGridAdapter : allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
