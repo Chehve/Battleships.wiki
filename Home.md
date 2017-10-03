@@ -103,3 +103,13 @@ Audio:
 23. ShipName :The names of all of the ships in the gam
 24. Tile ： knows its location on the grid, if it is a ship and if it has been shot before
 25. TileView： The values that are visable for a given tile.
+
+***
+
+**List of functional issues discovered and documented**
+
+1. src/DeploymentController.vb : Deploying a ship on a certain grid needs to be clicked 3 blocks above the said grid.
+2. src/model/AIOption.vb : Selecting a different difficulty level makes no difference to the game-play.
+3. src/model/AIMediumPlayer.vb : Doesn't work, AI difficulty stays the same as default after selecting.
+4. src/model/AIHardPlayer.vb : Doesn't work, same as 3.
+5. src/model/Direction.vb : Difficulty with changing ship directions while placing them, and sometimes cannot even change at all.
