@@ -88,3 +88,11 @@ Audio:
 8. MenuController : handle main menu input.
 9. UtilityFunctions : this file use to draw the field, background and animation.
 10. AIHardPlayer： Artificial Intelligence player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship.
+11. AIMediumPlayer： is a type of AIPlayer where it will try and destroy a ship if it has found a ship
+12. AIOption ： The different AI levels.
+13. AIPlayer ：is a type of player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles
+14. AttackResult： gives the result after a shot has been made.
+15. BattleShipsGame： controls a big part of the game. It will add the two players to the game and make sure that both 16 players ships are all deployed before starting the game.
+16. direction： the ship can be oriented.
+17. ISeaGrid:defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.
+18. player : has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attach.
