@@ -76,7 +76,8 @@ Audio:
 
 ***
 
-***List all files description***
+**List all files description**
+
 1. DeploymentController : This file use to handle deployment input and draw deployment. can get ship then mouse click.
 2. DiscoveryController : this file use to handle discovery input.
 3. EndingGameController : To handle end game input.
