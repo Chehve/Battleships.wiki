@@ -82,9 +82,9 @@ Audio:
 2. DiscoveryController : this file use to handle discovery input.
 3. EndingGameController : To handle end game input.
 4. GameController : use to handle user input
-5. GameLogic- Main
+5. GameLogic : Main
 6. GameResources : to load and show font , images , sound and music.
 7. GameState : use to load and save score.
 8. MenuController : handle main menu input.
 9. UtilityFunctions : this file use to draw the field, background and animation.
-10. AIHardPlayer： is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship.
+10. AIHardPlayer： Artificial Intelligence player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship.
